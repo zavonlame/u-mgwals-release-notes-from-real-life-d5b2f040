@@ -1,0 +1,1 @@
+v3.2.0 — Fixed: alarm now rings at 06:00 sharp. Known issue: user still hits snooze seven times, then blames the alarm for being late.
